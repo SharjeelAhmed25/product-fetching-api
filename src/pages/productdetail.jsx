@@ -12,6 +12,7 @@ const Productdetail = () => {
     let [data , setData] = useState([]);
     let [loader , setLaoder] = useState(true);
     
+    
       let mobiledata = async ()=>{
         try {
           setLaoder(true)
